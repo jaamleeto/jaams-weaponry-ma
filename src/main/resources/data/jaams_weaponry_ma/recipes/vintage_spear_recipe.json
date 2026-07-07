@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "spear",
+    "category": "equipment",
+    "pattern": [
+        "  a",
+        " b ",
+        "c  "
+    ],
+    "key": {
+        "a": {
+            "item": "jaams_weaponry_ma:double_vintage_alloy_ingot"
+        },
+        "b": {
+            "item": "jaams_weaponry:long_stick"
+        },
+        "c": {
+            "item": "minecraft:stick"
+        }
+    },
+    "result": {
+        "item": "jaams_weaponry_ma:vintage_spear",
+        "count": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "gnumus"
+        }
+    ]
+}

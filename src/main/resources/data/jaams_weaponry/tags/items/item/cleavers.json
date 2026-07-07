@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "jaams_weaponry_ma:dark_metal_cleaver",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:forgotten_steel_cleaver",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:vintage_cleaver",
+      "required": false
+    }
+  ]
+}

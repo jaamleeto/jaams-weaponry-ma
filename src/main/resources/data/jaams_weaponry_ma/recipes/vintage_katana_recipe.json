@@ -1,0 +1,28 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "katana",
+    "category": "equipment",
+    "pattern": [
+        "  a",
+        " a ",
+        "b  "
+    ],
+    "key": {
+        "a": {
+            "item": "jaams_weaponry_ma:double_vintage_alloy_ingot"
+        },
+        "b": {
+            "item": "minecraft:stick"
+        }
+    },
+    "result": {
+        "item": "jaams_weaponry_ma:vintage_katana",
+        "count": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "gnumus"
+        }
+    ]
+}

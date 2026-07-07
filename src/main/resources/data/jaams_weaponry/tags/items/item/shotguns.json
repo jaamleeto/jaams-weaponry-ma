@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "jaams_weaponry_ma:dark_metal_shotgun",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:forgotten_steel_shotgun",
+      "required": false
+    }
+  ]
+}

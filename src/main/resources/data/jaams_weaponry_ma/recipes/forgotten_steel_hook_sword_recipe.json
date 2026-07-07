@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "hook_sword",
+    "category": "equipment",
+    "pattern": [
+        "  a",
+        "ba ",
+        "c  "
+    ],
+    "key": {
+        "a": {
+            "item": "jaams_weaponry_ma:double_forgotten_steel_ingot"
+        },
+        "b": {
+            "item": "warriorsofpastepoch:forgotten_steel_ingot"
+        },
+        "c": {
+            "item": "jaams_weaponry:long_stick"
+        }
+    },
+    "result": {
+        "item": "jaams_weaponry_ma:forgotten_steel_hook_sword",
+        "count": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "warriorsofpastepoch"
+        }
+    ]
+}

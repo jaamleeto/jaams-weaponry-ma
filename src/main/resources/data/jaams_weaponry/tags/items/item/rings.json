@@ -1,0 +1,17 @@
+{
+    "replace": false,
+    "values": [
+        {
+            "id": "jaams_weaponry_ma:forgotten_steel_ring",
+            "required": false
+        },
+        {
+            "id": "jaams_weaponry_ma:dark_metal_ring",
+            "required": false
+        },
+        {
+            "id": "jaams_weaponry_ma:vintage_ring",
+            "required": false
+        }
+    ]
+}

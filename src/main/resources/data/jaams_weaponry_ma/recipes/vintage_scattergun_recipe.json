@@ -1,0 +1,37 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "scattergun",
+    "category": "equipment",
+    "pattern": [
+        "ab ",
+        "cdb",
+        " ce"
+    ],
+    "key": {
+        "a": {
+            "item": "jaams_weaponry_ma:double_vintage_alloy_ingot"
+        },
+        "b": {
+            "item": "minecraft:fire_charge"
+        },
+        "c": {
+            "item": "jaams_weaponry:short_stick"
+        },
+        "d": {
+            "item": "jaams_weaponry_ma:heavy_vintage_alloy_ingot"
+        },
+        "e": {
+            "item": "minecraft:leather"
+        }
+    },
+    "result": {
+        "item": "jaams_weaponry_ma:vintage_scattergun",
+        "count": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "gnumus"
+        }
+    ]
+}

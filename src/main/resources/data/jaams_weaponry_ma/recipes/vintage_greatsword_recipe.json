@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "greatsword",
+    "category": "equipment",
+    "pattern": [
+        "a",
+        "b",
+        "c"
+    ],
+    "key": {
+        "a": {
+            "item": "gnumus:vintage_alloy_ingot"
+        },
+        "b": {
+            "item": "jaams_weaponry_ma:heavy_vintage_alloy_ingot"
+        },
+        "c": {
+            "item": "minecraft:stick"
+        }
+    },
+    "result": {
+        "item": "jaams_weaponry_ma:vintage_greatsword",
+        "count": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "gnumus"
+        }
+    ]
+}

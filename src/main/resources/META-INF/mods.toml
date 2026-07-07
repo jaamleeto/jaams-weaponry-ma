@@ -1,0 +1,53 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT License"
+
+[[mods]]
+modId = "jaams_weaponry_ma"
+version = "1.0.0"
+displayName = "Jaam's Weaponry: Moongose Addon"
+displayURL="https://linktr.ee/jaamleeto"
+logoFile = "jaams_weaponry_ma_banner.png"
+authors = "Jaamleeto"
+description = "Adds Dark Metal, Forgotten Steel and Vintage Alloy tiers from various mods to Jaam's Weaponry."
+issueTrackerURL="https://linktr.ee/jaamleeto"
+
+[[dependencies.jaams_weaponry_ma]]
+    modId = "forge"
+    mandatory = true
+    versionRange = "[47,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.jaams_weaponry_ma]]
+    modId = "jaams_weaponry"
+    mandatory = true
+    versionRange = "[1.0,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.jaams_weaponry_ma]]
+    modId = "born_in_chaos_v1"
+    mandatory = false
+    versionRange = "[1,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.jaams_weaponry_ma]]
+    modId = "warriorsofpastepoch"
+    mandatory = false
+    versionRange = "[1,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.jaams_weaponry_ma]]
+    modId = "gnumus"
+    mandatory = false
+    versionRange = "[1,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+    [modproperties."jaams_weaponry_ma"]
+    catalogueItemIcon="jaams_weaponry_ma:dark_metal_buster_sword"
+    catalogueBackground=""
+    configuredBackground="minecraft:textures/block/spruce_planks.png"

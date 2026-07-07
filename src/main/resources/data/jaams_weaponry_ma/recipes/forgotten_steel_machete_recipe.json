@@ -1,0 +1,28 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "machete",
+    "category": "equipment",
+    "pattern": [
+        "  a",
+        " a ",
+        "b  "
+    ],
+    "key": {
+        "a": {
+            "item": "warriorsofpastepoch:forgotten_steel_ingot"
+        },
+        "b": {
+            "item": "jaams_weaponry:short_stick"
+        }
+    },
+    "result": {
+        "item": "jaams_weaponry_ma:forgotten_steel_machete",
+        "count": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "warriorsofpastepoch"
+        }
+    ]
+}

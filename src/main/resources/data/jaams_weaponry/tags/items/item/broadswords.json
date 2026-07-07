@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "jaams_weaponry_ma:dark_metal_broadsword",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:forgotten_steel_broadsword",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:vintage_broadsword",
+      "required": false
+    }
+  ]
+}

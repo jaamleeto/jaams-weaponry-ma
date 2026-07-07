@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "jaams_weaponry_ma:dark_metal_hammer",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:forgotten_steel_hammer",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:vintage_hammer",
+      "required": false
+    }
+  ]
+}

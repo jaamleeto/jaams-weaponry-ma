@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "jaams_weaponry_ma:dark_metal_katana",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:forgotten_steel_katana",
+      "required": false
+    },
+    {
+      "id": "jaams_weaponry_ma:vintage_katana",
+      "required": false
+    }
+  ]
+}

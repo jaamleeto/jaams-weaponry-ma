@@ -1,0 +1,276 @@
+{
+    "tab_id": "weaponry",
+    "priority": 0,
+    "entries": [
+        {
+            "item": "jaams_weaponry_ma:vintage_dagger",
+            "after": "jaams_weaponry:double_gold_ingot",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_knuckle",
+            "after": "jaams_weaponry_ma:vintage_dagger",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_cleaver",
+            "after": "jaams_weaponry_ma:vintage_knuckle",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_ring",
+            "after": "jaams_weaponry_ma:vintage_cleaver",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_kama",
+            "after": "jaams_weaponry_ma:vintage_ring",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_claw",
+            "after": "jaams_weaponry_ma:vintage_kama",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_machete",
+            "after": "jaams_weaponry_ma:vintage_claw",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_katar",
+            "after": "jaams_weaponry_ma:vintage_machete",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_hammer",
+            "after": "jaams_weaponry_ma:vintage_katar",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_battle_axe",
+            "after": "jaams_weaponry_ma:vintage_hammer",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_sickle",
+            "after": "jaams_weaponry_ma:vintage_battle_axe",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_longsword",
+            "after": "jaams_weaponry_ma:vintage_sickle",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_zweihander",
+            "after": "jaams_weaponry_ma:vintage_longsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_greatsword",
+            "after": "jaams_weaponry_ma:vintage_zweihander",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_broadsword",
+            "after": "jaams_weaponry_ma:vintage_greatsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_buster_sword",
+            "after": "jaams_weaponry_ma:vintage_broadsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_katana",
+            "after": "jaams_weaponry_ma:vintage_buster_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_butterfly_sword",
+            "after": "jaams_weaponry_ma:vintage_katana",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_hook_sword",
+            "after": "jaams_weaponry_ma:vintage_butterfly_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_scythe",
+            "after": "jaams_weaponry_ma:vintage_hook_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_greathammer",
+            "after": "jaams_weaponry_ma:vintage_scythe",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_spear",
+            "after": "jaams_weaponry_ma:vintage_greathammer",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_twinblade",
+            "after": "jaams_weaponry_ma:vintage_spear",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_saw_cleaver",
+            "after": "jaams_weaponry_ma:vintage_twinblade",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:vintage_scattergun",
+            "after": "jaams_weaponry_ma:vintage_saw_cleaver",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:heavy_vintage_alloy_ingot",
+            "after": "jaams_weaponry_ma:vintage_scattergun",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:double_vintage_alloy_ingot",
+            "after": "jaams_weaponry_ma:heavy_vintage_alloy_ingot",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "gnumus"
+                }
+            ]
+        }
+    ]
+}

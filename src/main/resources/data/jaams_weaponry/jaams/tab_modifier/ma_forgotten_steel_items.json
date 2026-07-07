@@ -1,0 +1,276 @@
+{
+    "tab_id": "weaponry",
+    "priority": 0,
+    "entries": [
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_dagger",
+            "after": "jaams_weaponry:double_diamond",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_knuckle",
+            "after": "jaams_weaponry_ma:forgotten_steel_dagger",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_cleaver",
+            "after": "jaams_weaponry_ma:forgotten_steel_knuckle",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_ring",
+            "after": "jaams_weaponry_ma:forgotten_steel_cleaver",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_kama",
+            "after": "jaams_weaponry_ma:forgotten_steel_ring",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_claw",
+            "after": "jaams_weaponry_ma:forgotten_steel_kama",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_machete",
+            "after": "jaams_weaponry_ma:forgotten_steel_claw",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_katar",
+            "after": "jaams_weaponry_ma:forgotten_steel_machete",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_hammer",
+            "after": "jaams_weaponry_ma:forgotten_steel_katar",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_battle_axe",
+            "after": "jaams_weaponry_ma:forgotten_steel_hammer",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_sickle",
+            "after": "jaams_weaponry_ma:forgotten_steel_battle_axe",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_longsword",
+            "after": "jaams_weaponry_ma:forgotten_steel_sickle",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_zweihander",
+            "after": "jaams_weaponry_ma:forgotten_steel_longsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_greatsword",
+            "after": "jaams_weaponry_ma:forgotten_steel_zweihander",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_broadsword",
+            "after": "jaams_weaponry_ma:forgotten_steel_greatsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_buster_sword",
+            "after": "jaams_weaponry_ma:forgotten_steel_broadsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_katana",
+            "after": "jaams_weaponry_ma:forgotten_steel_buster_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_butterfly_sword",
+            "after": "jaams_weaponry_ma:forgotten_steel_katana",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_hook_sword",
+            "after": "jaams_weaponry_ma:forgotten_steel_butterfly_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_scythe",
+            "after": "jaams_weaponry_ma:forgotten_steel_hook_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_greathammer",
+            "after": "jaams_weaponry_ma:forgotten_steel_scythe",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_spear",
+            "after": "jaams_weaponry_ma:forgotten_steel_greathammer",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_twinblade",
+            "after": "jaams_weaponry_ma:forgotten_steel_spear",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_saw_cleaver",
+            "after": "jaams_weaponry_ma:forgotten_steel_twinblade",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:forgotten_steel_shotgun",
+            "after": "jaams_weaponry_ma:forgotten_steel_saw_cleaver",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:heavy_forgotten_steel_ingot",
+            "after": "jaams_weaponry_ma:forgotten_steel_shotgun",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:double_forgotten_steel_ingot",
+            "after": "jaams_weaponry_ma:heavy_forgotten_steel_ingot",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "warriorsofpastepoch"
+                }
+            ]
+        }
+    ]
+}

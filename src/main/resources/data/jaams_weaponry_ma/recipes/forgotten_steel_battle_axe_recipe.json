@@ -1,0 +1,34 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "battle_axe",
+    "category": "equipment",
+    "pattern": [
+        "aba",
+        "aca",
+        " d "
+    ],
+    "key": {
+        "a": {
+            "item": "warriorsofpastepoch:forgotten_steel_ingot"
+        },
+        "b": {
+            "item": "jaams_weaponry_ma:double_forgotten_steel_ingot"
+        },
+        "c": {
+            "item": "jaams_weaponry:short_stick"
+        },
+        "d": {
+            "item": "minecraft:stick"
+        }
+    },
+    "result": {
+        "item": "jaams_weaponry_ma:forgotten_steel_battle_axe",
+        "count": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "warriorsofpastepoch"
+        }
+    ]
+}

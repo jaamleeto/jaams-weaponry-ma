@@ -1,0 +1,276 @@
+{
+    "tab_id": "weaponry",
+    "priority": 0,
+    "entries": [
+        {
+            "item": "jaams_weaponry_ma:dark_metal_dagger",
+            "after": "jaams_weaponry:double_netherite_ingot",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_knuckle",
+            "after": "jaams_weaponry_ma:dark_metal_dagger",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_cleaver",
+            "after": "jaams_weaponry_ma:dark_metal_knuckle",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_ring",
+            "after": "jaams_weaponry_ma:dark_metal_cleaver",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_kama",
+            "after": "jaams_weaponry_ma:dark_metal_ring",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_claw",
+            "after": "jaams_weaponry_ma:dark_metal_kama",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_machete",
+            "after": "jaams_weaponry_ma:dark_metal_claw",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_katar",
+            "after": "jaams_weaponry_ma:dark_metal_machete",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_hammer",
+            "after": "jaams_weaponry_ma:dark_metal_katar",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_battle_axe",
+            "after": "jaams_weaponry_ma:dark_metal_hammer",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_sickle",
+            "after": "jaams_weaponry_ma:dark_metal_battle_axe",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_longsword",
+            "after": "jaams_weaponry_ma:dark_metal_sickle",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_zweihander",
+            "after": "jaams_weaponry_ma:dark_metal_longsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_greatsword",
+            "after": "jaams_weaponry_ma:dark_metal_zweihander",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_broadsword",
+            "after": "jaams_weaponry_ma:dark_metal_greatsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_buster_sword",
+            "after": "jaams_weaponry_ma:dark_metal_broadsword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_katana",
+            "after": "jaams_weaponry_ma:dark_metal_buster_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_butterfly_sword",
+            "after": "jaams_weaponry_ma:dark_metal_katana",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_hook_sword",
+            "after": "jaams_weaponry_ma:dark_metal_butterfly_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_scythe",
+            "after": "jaams_weaponry_ma:dark_metal_hook_sword",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_greathammer",
+            "after": "jaams_weaponry_ma:dark_metal_scythe",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_spear",
+            "after": "jaams_weaponry_ma:dark_metal_greathammer",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_twinblade",
+            "after": "jaams_weaponry_ma:dark_metal_spear",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_saw_cleaver",
+            "after": "jaams_weaponry_ma:dark_metal_twinblade",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:dark_metal_shotgun",
+            "after": "jaams_weaponry_ma:dark_metal_saw_cleaver",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:heavy_dark_metal_ingot",
+            "after": "jaams_weaponry_ma:dark_metal_shotgun",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        },
+        {
+            "item": "jaams_weaponry_ma:double_dark_metal_ingot",
+            "after": "jaams_weaponry_ma:heavy_dark_metal_ingot",
+            "weight": 0,
+            "conditions": [
+                {
+                    "mod_id": "born_in_chaos_v1"
+                }
+            ]
+        }
+    ]
+}
