@@ -18,14 +18,15 @@ public class VintageAlloyItems {
     // -- Ingots --
     public static final RegistryObject<Item> HEAVY_VINTAGE_ALLOY_INGOT = REGISTRY.register("heavy_vintage_alloy_ingot",
             () -> new Item(new Item.Properties()));
-    public static final RegistryObject<Item> DOUBLE_VINTAGE_ALLOY_INGOT = REGISTRY.register("double_vintage_alloy_ingot",
+    public static final RegistryObject<Item> DOUBLE_VINTAGE_ALLOY_INGOT = REGISTRY.register(
+            "double_vintage_alloy_ingot",
             () -> new Item(new Item.Properties()));
 
     // Repair ingredient
     private static final Ingredient VINTAGE_ALLOY_INGOT = Ingredient.of(
             ForgeRegistries.ITEMS.getValue(new ResourceLocation("gnumus:vintage_alloy_ingot")));
 
-    // Iron tier, speed 6.3, enchant 14
+    // Iron tier, speed 6.6, enchant 14
     // Simple: 900, Medium: 1000, Heavy: 1100, Ultra: 1200/1300
 
     public static final RegistryObject<Item> VINTAGE_ALLOY_DAGGER = REGISTRY.register("vintage_dagger",
@@ -55,9 +56,11 @@ public class VintageAlloyItems {
     public static final RegistryObject<Item> VINTAGE_ALLOY_KATANA = REGISTRY.register("vintage_katana",
             () -> TieredWeapons.sword(1000, 6.3f, 2.5f, 2, 14,
                     Ingredient.of(new ItemStack(VintageAlloyItems.DOUBLE_VINTAGE_ALLOY_INGOT.get())), 3, -2.2f));
-    public static final RegistryObject<Item> VINTAGE_ALLOY_BUTTERFLY_SWORD = REGISTRY.register("vintage_butterfly_sword",
-            () -> TieredWeapons.sword(1000, 6.3f, 3f, 2, 14,
-                    Ingredient.of(new ItemStack(VintageAlloyItems.DOUBLE_VINTAGE_ALLOY_INGOT.get())), 3, -2.6f));
+    public static final RegistryObject<Item> VINTAGE_ALLOY_BUTTERFLY_SWORD = REGISTRY
+            .register("vintage_butterfly_sword",
+                    () -> TieredWeapons.sword(1000, 6.3f, 3f, 2, 14,
+                            Ingredient.of(new ItemStack(VintageAlloyItems.DOUBLE_VINTAGE_ALLOY_INGOT.get())), 3,
+                            -2.6f));
     public static final RegistryObject<Item> VINTAGE_ALLOY_HOOK_SWORD = REGISTRY.register("vintage_hook_sword",
             () -> TieredWeapons.sword(1000, 6.3f, 3.5f, 2, 14,
                     Ingredient.of(new ItemStack(VintageAlloyItems.DOUBLE_VINTAGE_ALLOY_INGOT.get())), 3, -2.6f));
