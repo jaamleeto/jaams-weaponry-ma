@@ -1,4 +1,4 @@
-# Jaam's Weaponry: Moongose Addon
+# Jaam's Weaponry: Mongoose Addon
 
 An addon for **Jaam's Weaponry** mod for Minecraft Forge 1.20.1 that adds **Dark Metal**, **Forgotten Steel** and **Vintage Alloy** weapons and tools.
 
